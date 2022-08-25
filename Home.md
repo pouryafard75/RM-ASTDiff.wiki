@@ -2,7 +2,7 @@ Welcome to the RM-ASTDiff wiki!
 
 ## Diff
 
-You can run this tool on:
+You can run this tool as below:
 
 ### Run the diff commit-level:
 ```ProjectASTDiff projectASTDiff = ProjectASTDiffer.fromURL(url).diff();```
