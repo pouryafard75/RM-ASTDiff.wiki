@@ -7,6 +7,9 @@ You can run this tool as below:
 ### Run the diff commit-level:
 ```ProjectASTDiff projectASTDiff = ProjectASTDiffer.fromURL(url).diff();```
 
+### Run the diff locally-cloned-repo level:
+```ProjectASTDiff projectASTDiff = ProjectASTDiffer.fromLocalRepo(localDir,commitID).diff();```
+
 ### Run the diff directory-level:
 ```ProjectASTDiff projectASTDiff = ProjectASTDiffer.fromLocalDirectories(dir1 , dir2) .diff()```
 
